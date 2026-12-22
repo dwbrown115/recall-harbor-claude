@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "recall-harbor": {
+      "type": "http",
+      "url": "https://claude.recallharbor.app/mcp"
+    }
+  }
+}
