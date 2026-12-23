@@ -1,7 +1,7 @@
 {
   "name": "recall-harbor",
   "displayName": "Recall Harbor",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Search and cite your Recall Harbor notes, check stock, or save a new note with the text you provide.",
   "author": {
     "name": "Silvercastle Digital"
@@ -11,5 +11,13 @@
   "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://recallharbor.app/support#claude",
   "privacyPolicyUrl": "https://recallharbor.app/privacy",
-  "termsOfServiceUrl": "https://recallharbor.app/terms"
+  "termsOfServiceUrl": "https://recallharbor.app/terms",
+  "repository": "https://github.com/dwbrown115/recall-harbor-claude",
+  "documentationUrl": "https://recallharbor.app/support#claude",
+  "keywords": [
+    "notes",
+    "search",
+    "inventory",
+    "knowledge management"
+  ]
 }
