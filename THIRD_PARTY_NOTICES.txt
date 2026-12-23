@@ -1,4 +1,4 @@
-Recall Harbor includes an adaptation of the Lucide Anchor icon in assets/logo.png.
+Recall Harbor includes an adaptation of the Lucide Anchor icon in .claude-plugin/icon.png.
 The following notices are from lucide-react 1.31.0 (https://lucide.dev/license).
 
 ISC License
