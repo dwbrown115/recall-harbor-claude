@@ -1,7 +1,7 @@
 {
   "name": "recall-harbor",
   "displayName": "Recall Harbor",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Search and cite your Recall Harbor notes, check stock, or save a new note with the text you provide.",
   "author": {
     "name": "Silvercastle Digital"
