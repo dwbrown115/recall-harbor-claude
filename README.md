@@ -14,18 +14,11 @@ Substitute names from your library. The third example saves a real note if your 
 
 You need a Recall Harbor account. Free includes limited connected-app usage. [Plan & billing](https://recallharbor.app/signin?return_to=%2Flibrary%3Fbilling%3Dplans) shows your allowance.
 
-1. Add the Recall Harbor plugin in Claude and choose **Connect**. For the connector alone, add a custom connector with the address below.
-2. Sign in to Recall Harbor. Check the account, library and requested permissions before you approve. Reading notes, creating new notes and reading stock are separate permissions.
-3. Enable Recall Harbor in your conversation. For a user-held library, keep a device online with the library unlocked and connected-app reads enabled. For a cloud-access library, Harbor can decrypt authorized reads even when your devices are offline.
+Choose **Connect** for Recall Harbor in Claude or Claude Code. Sign in to Harbor and check the library and permissions before you approve. Reading notes, creating new notes and reading stock are separate permissions.
+
+Enable Recall Harbor in your conversation. For a user-held library, keep a device online with the library unlocked and connected-app reads enabled. For a cloud-access library, Harbor can decrypt authorized reads even when your devices are offline.
 
 The connector address is `https://claude.recallharbor.app/mcp`.
-
-In Claude Code, run the following commands from the plugin folder. Open `/mcp` in the new session to sign in.
-
-```sh
-claude plugin validate --profile directory --strict .
-claude --plugin-dir .
-```
 
 If a request fails, ask Claude to check your Recall Harbor connection. Check the permissions on the account you connected and the read settings on your device. See [Claude setup and troubleshooting](https://recallharbor.app/support#claude).
 
@@ -39,7 +32,7 @@ If a request fails, ask Claude to check your Recall Harbor connection. Check the
 | `inventory_stock` | Looks up current stock in the inventory you name, optionally for one item. Stock stays unchanged. |
 | `publish_note` | Sends the title and text you explicitly ask to save. Harbor encrypts the new note for storage, labels it as coming from Claude and returns a receipt. Existing notes stay unchanged. |
 
-The plugin contains a Markdown skill and a remote MCP connection. It installs no local server, hooks or background tasks. It does not import Claude conversations, memory, conversation summaries or files. For a save, supply the standalone text you want in your library.
+The plugin contains a Markdown skill and a remote MCP connection. It runs no local server, hooks or background tasks. It does not import Claude conversations, memory, conversation summaries or files. For a save, supply the standalone text you want in your library.
 
 Sign-in and consent use `recallharbor.app`. Harbor’s OAuth service at `ca-lattice-web.icysand-e15f37ff.centralus.azurecontainerapps.io` handles tokens. Tool requests go to `claude.recallharbor.app` over HTTPS.
 
